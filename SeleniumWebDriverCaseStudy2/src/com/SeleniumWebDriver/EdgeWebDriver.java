@@ -25,14 +25,14 @@ public class EdgeWebDriver {
 	@Test
 	public void TestMethod() throws Exception {
 		driver.get(URL);
-		driver.findElement(By.id("log_email")).sendKeys("6392537076");
-		driver.findElement(By.id("log_password")).sendKeys("Devansh@808");
+		driver.findElement(By.id("log_email")).sendKeys("7667409916");
+		driver.findElement(By.id("log_password")).sendKeys("Bish@kh@1002");
 		Thread.sleep(10000);
 		driver.findElement(By.cssSelector("input[value='Login']")).click();
 		Thread.sleep(1000);
 		String title = driver.findElement(By.tagName("body")).getText();
 
-		if (title.toLowerCase().contains("welcome devansh bajpai")) {
+		if (title.toLowerCase().contains("welcome Bishakha Bharti")) {
 			System.out.println("Login Passed");
 		} else {
 			System.out.println("Login Failed");
